@@ -22,8 +22,9 @@
 
 
 ### ビルド方法
-下記URLから、ソースをダウンロードして、VisualStudio2013以降でソリューションを開いてください。
-https://github.com/wordconverter/WordConverter_v2/archive/master.zip
+* 下記URLから、ソースをダウンロードして、VisualStudio2013以降でソリューションを開いてください。
+* https://github.com/wordconverter/WordConverter_v2/archive/master.zip
 
-その後に、ビルドを実行、ログイン画面→DB接続画面でDB設定、999でログイン。
-タスクトレイからコンテキストメニューを表示できるので、個人設定画面でホットキーを割り当て使用する。
+* その後に、ビルドを実行、ログイン画面→DB接続画面でDB設定、999でログイン。
+
+* タスクトレイからコンテキストメニューを表示できるので、個人設定画面でホットキーを割り当て使用する。
