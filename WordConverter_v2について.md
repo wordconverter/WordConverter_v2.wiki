@@ -18,7 +18,7 @@
 途中まで実装している編集画面の一括登録機能で行います。
 下記フォーマットのエクセルを読み込めばOK。
 ![エビフライトライアングル](http://i.imgur.com/Jjwsc.jpg "サンプル")
-![一括登録用のフォーマット](http://i.imgur.com/gallery/EQh9FOk.jpg)
+![一括登録用のフォーマット](http://i.imgur.com/EQh9FOk.jpg)
 
 
 ### 実装途中の機能について
